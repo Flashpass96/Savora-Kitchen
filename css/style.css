@@ -6,38 +6,48 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
 }
 
 .header {
   font-family: 'Poppins', sans-serif;
   font-size: 14px;
   line-height: 1.5;
-  background-color: #17212A;
-  border-bottom: 1px solid #F5EDE0;
+  background-color: var(--background-color);
+  border-bottom: 1px solid var(--secondary-color);
 }
 
 .header .container {
+  width: 100%;
+  top: 0;
+  right: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
   max-width: 1200px;
   margin: 0 auto;
   padding: 35px;
+  z-index: 1000;
 }
 
 .header__logo h1 {
+  display: flex;
+  align-items: center;
   font-family: 'Playfair Display', serif;
   font-size: 28px;
   line-height: 1.2;
   color: #fff;
+  column-gap: 0.5rem;
 }
 
 .header__logo h1 span {
-  color: #D9A65B;
+  color: var(--primary-color);
 }
 
 .header__nav ul {
   display: flex;
+  display: flex;
+  column-gap: 0.5rem;
   list-style: none;
   gap: 20px;
 }
@@ -45,21 +55,21 @@
 .header__nav ul li a {
   font-size: 14px;
   font-family: 'Poppins', sans-serif;
-  color: #fff;
+  color: var(--secondary-color);
   text-decoration: none;
   transition: color 0.3s ease;
 }
 
 .header__nav ul li a:hover,
 .header__nav ul li a:active {
-  color: #D9A65B;
+  color: var(--primary-color);
 }
 
 
 .btn {
   padding: 10px 20px;
-  border: 1px solid #D9A65B;
-  color: #fff;
+  border: 1px solid var(--border-color);
+  color: var(--secondary-color);
   text-decoration: none;
   transition: background-color 0.3s ease;
 }
@@ -69,10 +79,35 @@
   font-size: 14px;
   font-weight: 600;
   padding: 14px 28px;
-  background-color: #D9A65B;
-  color: #F5EDE0;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
 }
 
 .order-now .btn-primary:hover {
   background-color: #d7af73;
+}
+
+.ham-menu {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 28px;
+  height: 18px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.ham-menu span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: var(--secondary-color);
+  border-radius: 999px;
+}
+
+.ham-menu span:nth-child(3) {
+ width: 65%;
 }
