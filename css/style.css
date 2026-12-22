@@ -13,7 +13,7 @@
   font-size: 14px;
   line-height: 1.5;
   background-color: #17212A;
-  border-bottom: 1px solid #ccc;
+  border-bottom: 1px solid #F5EDE0;
 }
 
 .header .container {
@@ -30,7 +30,6 @@
   font-size: 28px;
   line-height: 1.2;
   color: #fff;
-  margin-left: 20px;
 }
 
 .header__logo h1 span {
@@ -56,9 +55,6 @@
   color: #D9A65B;
 }
 
-.order-now {
-  margin-right: 30px;
-}
 
 .btn {
   padding: 10px 20px;
@@ -74,7 +70,7 @@
   font-weight: 600;
   padding: 14px 28px;
   background-color: #D9A65B;
-  color: #fff;
+  color: #F5EDE0;
 }
 
 .order-now .btn-primary:hover {
