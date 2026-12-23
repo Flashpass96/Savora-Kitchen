@@ -141,15 +141,37 @@ body {
 
 /* Hero */
 
-
 .hero {
   display: flex;
   align-items: center;
+  height: 100vh;
   width: 100%;
   max-width: 1200px;
-  margin-bottom: 20px auto;
   padding: 35px;
   z-index: 1;
+  /* position: relative; */
+}
+
+.hero__video {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.hero__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 2;
 }
 
 .hero .container {
@@ -157,10 +179,13 @@ body {
 }
 
 .hero__content .hero__text {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: 20px;
   line-height: 1.1;
+  z-index: 3;
+  transition: tra;
 }
 
 .hero__text small {
@@ -188,11 +213,11 @@ body {
 }
 
 .explore-menu {
-  margin-top: 20px;
   display: flex;
   align-items: center;
   gap: 20px;
 }
+
 .explore-menu .btn-primary {
   font-weight: 600;
   padding: 10px 20px;
