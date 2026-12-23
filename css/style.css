@@ -83,6 +83,7 @@ body {
 
 .btn:hover {
   background-color: var(--primary-color);
+  color: #000000;
 }
 
 .order-now .btn-primary {
@@ -139,6 +140,39 @@ body {
 }
 
 /* Hero */
+
+
+.hero {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+  margin-bottom: 20px auto;
+  padding: 35px;
+  z-index: 1;
+}
+
+.hero .container {
+  padding: 150px 80px;
+}
+
+.hero__content .hero__text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  line-height: 1.08;
+}
+
+.hero__content small {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary-color);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
 
 .explore-menu {
   display: flex;
