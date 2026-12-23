@@ -165,12 +165,9 @@ body {
 
 .hero__content small {
   font-family: 'Poppins', sans-serif;
+  font-weight: 500;
   font-size: 14px;
-  font-weight: 300;
-  font-size: 14px;
-  font-weight: 600;
   color: var(--primary-color);
-  text-transform: uppercase;
   letter-spacing: 1px;
 }
 
