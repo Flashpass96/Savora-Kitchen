@@ -40,7 +40,7 @@ body {
   font-family: 'Playfair Display', serif;
   font-size: 28px;
   line-height: 1.2;
-  color: #fff;
+  color: var(--secondary-color);
 }
 
 .header__logo h1 span {
@@ -62,7 +62,7 @@ body {
 }
 
 .header__nav ul li a {
-  color: var(--secondary-color);
+  color: #fff;
   text-decoration: none;
   transition: color 0.3s ease;
 }
@@ -160,10 +160,10 @@ body {
   display: flex;
   flex-direction: column;
   gap: 20px;
-  line-height: 1.08;
+  line-height: 1.1;
 }
 
-.hero__content small {
+.hero__text small {
   font-family: 'Poppins', sans-serif;
   font-weight: 500;
   font-size: 14px;
@@ -171,7 +171,24 @@ body {
   letter-spacing: 1px;
 }
 
+.hero__text h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 72px;
+  color: #ffffff;
+}
+
+.hero__text p {
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 20px;
+  font-weight: 400;
+  font-size: 16px;
+  color: var(--secondary-color);
+  line-height: 1.5;
+}
+
 .explore-menu {
+  margin-top: 20px;
   display: flex;
   align-items: center;
   gap: 20px;
