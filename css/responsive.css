@@ -64,11 +64,19 @@
 
   .hero .container {
     padding: 100px 20px;
-    margin-top: 20rem;
+    margin-top: 10rem;
   }
 
   .hero__text {
-    text-wrap: nowrap;
+    text-wrap: wrap;
+  }
+
+  .our-story .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    column-gap: 20px;
   }
 }
 
