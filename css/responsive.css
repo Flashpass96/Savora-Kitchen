@@ -46,8 +46,25 @@
     text-align: center;
   }
 
-  .hero {
-    height: auto;
+  .hero__video {
+    display: none;
+  }
+
+  .hero__video2 {
+    display: block;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+ }
+
+  .hero .container {
+    padding: 100px 20px;
+    margin-top: 20rem;
   }
 }
 
