@@ -45,6 +45,10 @@
     display: block;
     text-align: center;
   }
+
+  .hero {
+    height: auto;
+  }
 }
 
 @media (min-aspect-ratio: 16/9) {

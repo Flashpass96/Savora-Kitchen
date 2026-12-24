@@ -176,6 +176,7 @@ body {
 
 .hero .container {
   padding: 150px 80px;
+  margin-top: 80px;
 }
 
 .hero__content .hero__text {
