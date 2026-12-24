@@ -5,14 +5,21 @@
 * {
   margin: 0;
   padding: 0;
+   list-style: none;
+  text-decoration: none;
+  scroll-padding-top: 2rem;
+  scroll-behavior: smooth;
   box-sizing: border-box;
   font-family: 'Poppins', sans-serif;
   color: #ffffff;
-  overflow: hidden;
 }
 
 body {
   background-color: var(--background-color);
+}
+
+section {
+  padding: 4.5rem;
 }
 
 .header {
@@ -203,7 +210,8 @@ body {
   transition: tra;
 }
 
-.hero__text small {
+.hero__text small,
+.our-story-content small {
   font-family: 'Poppins', sans-serif;
   font-weight: 500;
   font-size: 14px;
@@ -218,7 +226,8 @@ body {
   color: #ffffff;
 }
 
-.hero__text p {
+.hero__text p,
+.our-story-content p {
   font-family: 'Poppins', sans-serif;
   margin-bottom: 20px;
   font-weight: 400;
@@ -238,3 +247,25 @@ body {
   padding: 10px 20px;
   background-color: var(--primary-color);
 }
+
+/* Our Story */
+
+.our-story .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.our-story-image img {
+  width: 520px;
+  height: 400px;
+  object-fit: cover;
+  margin-left: 20px;
+}
+
+.our-story .our-story-content {
+  line-height: 1.08;
+}
+
+.our-story-content h2 {}
