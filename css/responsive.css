@@ -66,6 +66,10 @@
     padding: 100px 20px;
     margin-top: 20rem;
   }
+
+  .hero__text {
+    text-wrap: nowrap;
+  }
 }
 
 @media (min-aspect-ratio: 16/9) {
