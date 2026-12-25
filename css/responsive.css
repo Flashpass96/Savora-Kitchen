@@ -63,12 +63,8 @@
  }
 
   .hero .container {
-    padding: 100px 20px;
-    margin-top: 10rem;
-  }
-
-  .hero__text {
-    text-wrap: wrap;
+    /* padding: 100px 20px;
+    margin-top: 10rem; */
   }
 
   .our-story .container {
