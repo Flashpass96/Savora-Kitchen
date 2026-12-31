@@ -1,8 +1,16 @@
 @media (max-width: 852px) {
+
+  section {
+    padding: 56px 24px;
+  }
+
   .header .container {
-    padding: 20px;
-    max-width: 1200px;
-    margin: 0 auto;
+    height: 64px;
+    padding: 0 24px;
+  }
+
+  .header__logo p {
+    font-size: 22px;
   }
 
   .ham-menu {
@@ -43,7 +51,11 @@
 
   .header__nav .order-now .btn-primary {
     display: block;
-    text-align: center;
+  }
+
+  .hero {
+    min-height: 600px;
+    height: calc(100svh - 64px);
   }
 
   .hero__video {
@@ -52,27 +64,49 @@
 
   .hero__video2 {
     display: block;
-    position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    z-index: -1;
  }
 
+  .hero__overlay {
+    background: linear-gradient(0deg, rgba(23, 33, 42, 0.92) 30%, rgba(23, 33, 42, 0.4) 100%);
+  }
+
   .hero .container {
-    /* padding: 100px 20px;
-    margin-top: 10rem; */
+    padding: 0 24px;
+  }
+
+  .hero__content .hero__text {
+    max-width: none;
+  }
+
+  .hero__text h1 {
+    font-size: 44px;
+    line-height: 1.1;
+  }
+
+  .explore-menu {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
   }
 
   .our-story .container {
-    display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    column-gap: 20px;
+    align-items: stretch;
+    gap: 24px;
+  }
+
+  .our-story-image img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .our-story .our-story-content {
+    max-width: none;
+  }
+
+  .our-story-content h2 {
+    font-size: 32px;
   }
 }
 
